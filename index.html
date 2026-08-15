@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>តារាងពិន្ទុសិស្ស</title>
+    <!-- Google Fonts សម្រាប់ Font ខ្មែរ -->
+    <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@400;700&family=Khmer+OS+Muol+Light&family=Koh+Santepheap:wght@400;700&family=Siemreap&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Khmer OS Battambang', 'Segoe UI', sans-serif;
+            margin: 20px;
+        }
+
+        .sign-out {
+            color: rgb(224, 13, 13);
+            font-weight: bold;
+            text-decoration: underline;
+            margin-bottom: 20px;
+            display: inline-block;
+        }
+
+        h2 {
+            text-align: center;
+            font-family: 'Khmer OS Muol Light', sans-serif;
+            margin-bottom: 15px;
+        }
+
+        table {
+            width: 85%;
+            margin: 0 auto;
+            border-collapse: collapse;
+            text-align: center;
+        }
+
+        th, td {
+            border: 1px solid #333;
+            padding: 8px;
+            vertical-align: middle;
+        }
+
+        /* ប្តូរពណ៌បៃតងទៅជាពណ៌ខៀវ (Green to Blue) */
+        th {
+            background-color: #0d6efd; 
+            color: white;
+            font-weight: bold;
+            font-family: 'Kantumruy Pro', sans-serif;
+        }
+
+        /* ប្តូរពណ៌ស្វាយទៅជាពណ៌ក្រហម (Purple to Red) */
+        .footer-row {
+            background-color: #dc3545; 
+            color: white;
+            font-weight: bold;
+            font-family: 'Kantumruy Pro', sans-serif;
+        }
+
+        /* ពុម្ពអក្សរខ្មែររ៉ង់ដំ */
+        .font-style-1 { font-family: 'Siemreap', sans-serif; }
+        .font-style-2 { font-family: 'Koh Santepheap', sans-serif; }
+        .font-style-3 { font-family: 'Kantumruy Pro', sans-serif; }
+        .font-style-4 { font-family: 'Khmer OS Battambang', sans-serif; }
+
+        .profile-img {
+            width: 45px;
+            height: 45px;
+            object-fit: cover;
+            border-radius: 50%; 
+            background-color: transparent; 
+        }
+
+        .action-links a {
+            text-decoration: none;
+            color: black;
+            margin: 0 5px;
+        }
+
+        .action-links a:hover {
+            text-decoration: underline;
+        }
+
+        hr {
+            height: 2px;
+            background-color: gray;
+            border: none;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <a href="#" class="sign-out">Sign Out</a>
+    <hr>
+
+    <h2>ពិន្ទុសិស្ស</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th rowspan="2">No</th>
+                <th rowspan="2">Photo</th>
+                <th colspan="2">Full Name</th>
+                <th rowspan="2">Gender</th>
+                <th colspan="3">Subject</th>
+                <th rowspan="2">Score</th>
+                <th rowspan="2">Result</th>
+                <th rowspan="2">Action</th>
+            </tr>
+            <tr>
+                <th>First Name</th>
+                <th>Last Name</th>
+                <th>MS</th>
+                <th>HTML</th>
+                <th>CSS</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr class="font-style-1">
+                <td>1</td>
+                <td><img src="K1.jpg" alt="Photo" class="profile-img"></td>
+                <td>Jennie</td>
+                <td>Kim</td>
+                <td>F</td>
+                <td>80</td>
+                <td>60</td>
+                <td>50</td>
+                <td>190</td>
+                <td>ជាប់</td>
+                <td class="action-links"><a href="#">Edit</a> | <a href="#">Show</a> | <a href="#">Delete</a></td>
+            </tr>
+            <tr class="font-style-2">
+                <td>2</td>
+                <td><img src="K2.jpg" alt="Photo" class="profile-img"></td>
+                <td>Lalisa</td>
+                <td>Manoban</td>
+                <td>F</td>
+                <td>70</td>
+                <td>80</td>
+                <td>100</td>
+                <td>250</td>
+                <td>ជាប់</td>
+                <td class="action-links"><a href="#">Edit</a> | <a href="#">Show</a> | <a href="#">Delete</a></td>
+            </tr>
+            <tr class="font-style-3">
+                <td>3</td>
+                <td><img src="K3.jpg" alt="Photo" class="profile-img"></td>
+                <td>Chaeyoung</td>
+                <td>Park</td>
+                <td>F</td>
+                <td>70</td>
+                <td>80</td>
+                <td>50</td>
+                <td>200</td>
+                <td>ជាប់</td>
+                <td class="action-links"><a href="#">Edit</a> | <a href="#">Show</a> | <a href="#">Delete</a></td>
+            </tr>
+            <tr class="font-style-4">
+                <td>4</td>
+                <td><img src="K4.jpg" alt="Photo" class="profile-img"></td>
+                <td>Suzy</td>
+                <td>Bae</td>
+                <td>F</td>
+                <td>90</td>
+                <td>80</td>
+                <td>60</td>
+                <td>230</td>
+                <td>ជាប់</td>
+                <td class="action-links"><a href="#">Edit</a> | <a href="#">Show</a> | <a href="#">Delete</a></td>
+            </tr>
+            <!-- កែប្រែ Font ជួរទី ៥ ឱ្យដូចគេដូចឯង -->
+            <tr class="font-style-1">
+                <td>5</td>
+                <td><img src="K5.jpg" alt="Photo" class="profile-img"></td>
+                <td>Yoona</td>
+                <td>Im</td>
+                <td>F</td>
+                <td>100</td>
+                <td>100</td>
+                <td>100</td>
+                <td>300</td>
+                <td>ជាប់</td>
+                <td class="action-links"><a href="#">Edit</a> | <a href="#">Show</a> | <a href="#">Delete</a></td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr class="footer-row">
+                <td colspan="11">សរុប ៥នាក់ | ស្រី ៥នាក់</td>
+            </tr>
+        </tfoot>
+    </table>
+
+</body>
+</html>
